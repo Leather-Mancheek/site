@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт-визитка</title>
+    <link rel="stylesheet" href="web-visit.css"> * <!--Связываем css код с сайтом-->
+</head>
+
+<body>
+    <header class="head"> <!--Создаем хеадер, в котором сожержится навигация и лого-->
+        <div class="div-container container-header">
+            <div id="logo"> <!--Лого-->
+                <img onclick="openImg()" class="logo" src="Зум иконка.jpg" alt="logo">
+                <h3 class="name">name</h3>
+            </div>
+            <div id="navigation"> <!--Создаем навигацию-->
+                <nav class="navbar">
+                    <ul class="nav-links">
+                        <li><a href="#hero">Главная</a></li>
+                        <li><a href="#about">О участнике</a></li>
+                        <li><a href="#video">Видео</a></li>
+                        <li><a href="#gallery">Галерея</a></li>
+                        <li><a href="#conf">Конференции</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div id="exit"> <!--Кнопка выхода-->
+                <img class="exit" src="" alt="exit">
+            </div>
+            <input type="search"> <!--Меню поиска-->
+        </div>
+    </header>
+    <img class="hidden__img" src="Lucid_Origin______________Zoom_________________________________0.jpg" alt="">
+    <main class="main"> <!--Создаем меин, в котором будет все содержание-->
+        <section class="hero" id="hero">
+            <div class="div-container container-hero">
+                <img class="hero-img" src="Lucid_Origin______________Zoom_________________________________1.jpg"
+                    alt="бла бла бла">
+                <div class="hero-content">
+                    <h3 class="hero__title">Участник конференции</h3>
+                    <p>Однажды, ничего не подозревая, зашел на обычную конференцию, но после не смог выйти, и остался
+                        там навсегда</p>
+                    <a href="net.html"><button>Узнать больше</button></a>
+                </div>
+            </div>
+        </section>
+        <section class="about" id="about">
+            <div class="about__container container-about">
+                <h3 class="about__title">О участнике</h3>
+            </div>
+            <div class="about__container">
+                <ul class="about__list">
+                    <h4 class="about__name">Навыки участника</h4>
+                    <li class="about__item">
+                        <h5 class="about__name">Сидеть на конференции</h5>
+                        <div class="full">
+                            <div class="fill-sit"></div>
+                        </div>
+                    </li>
+                    <li class="about__item">
+                        <h5 class="about__name">Включать демонстрацию</h5>
+                        <div class="full">
+                            <div class="fill-dem"></div>
+                        </div>
+                    </li>
+                    <li class="about__item">
+                        <h5 class="about__name">Знать что-то кроме конференций</h5>
+                        <div class="full"></div>
+                    </li>
+                </ul>
+                <img class="about__img-group" src="img-group.png" alt="img-group">
+            </div>
+        </section>
+        <section class="video" id="video">
+            <div class="div-video container-video">
+                <h3 class="video__title" id="video">Видео</h3>
+                <iframe class="video__video" src="https://rutube.ru/play/embed/f8ce44ad3b72c1533fc9250cff3de371/"
+                    style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen
+                    allowFullScreen></iframe>
+            </div>
+        </section>
+        <section class="gallery" id="gallery">
+            <div class="gallery__container">
+                <h3 class="gallery__title">Галерея</h3>
+                <div class="gallery__group">
+                    <img class="gallery__img" src="Lucid_Origin______________Zoom_________________________________0.jpg"
+                        alt="">
+                    <img class="gallery__img" src="Lucid_Origin______________Zoom_________________________________1.jpg"
+                        alt="">
+                    <img class="gallery__img" src="Lucid_Origin______________Zoom_________________________________2.jpg"
+                        alt="">
+                    <img class="gallery__img" src="Lucid_Origin_A_participant_in_a_Zoom_conference_sitting_in_fro_2.jpg"
+                        alt="">
+                    <img class="gallery__img" src="Lucid_Origin_A_participant_in_a_Zoom_conference_sitting_in_fro_3.jpg"
+                        alt="">
+                </div>
+            </div>
+        </section>
+        <section class="conf" id="conf">
+
+        </section>
+    </main>
+    <footer class="foot">
+        <div class="container container__footer">
+            <div class="footer__social">
+                <ul class="footer__social">
+                    <li class="ul__link__icon"><img class="social__icons" src="tg.png" alt="telegram"></li>
+                    <li class="ul__link__icon"><img class="social__icons" src="ins.png" alt="instagram"></li>
+                    <li class="ul__link__icon"><img class="social__icons" src="wa.png" alt="whatsapp"></li>
+                </ul>
+            </div>
+        </div>
+      <p class="footer__data">
+            © Кристофор. 2025. Все права защищены ©
+        </p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
